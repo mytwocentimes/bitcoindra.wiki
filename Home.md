@@ -30,6 +30,9 @@ What I like about the page is that it focuses on "contributors" which can be *co
 _**Budget**
 See how money openly circulates through webpack. All contributions and all expenses are published in our transparent public ledger. Learn who is donating, how much, where is that money going, submit expenses, get reimbursed and more!_
 
+## Some interesting insight from MIT Joi Ito speaking with Gavin Andresen, Cory Fields, and Wladimir van der Laan
+
+https://youtu.be/MGiv-OuIA5I?t=3010
 
 #LOGO
 ![BitDRA logo](https://images.squarespace-cdn.com/content/v1/5d5a65aa1f704e0001e8612b/1568572835203-W5QL6PLPQPG1RK36NQ5Y/ke17ZwdGBToddI8pDm48kMH0ySQ2bEXNjSyFsxJdm3IUqsxRUqqbr1mOJYKfIPR7LoDQ9mXPOjoJoqy81S2I8N_N4V1vUb5AoIIIbLZhVYxCRW4BPu10St3TBAUQYVKctILBO2L3YIMqWCFdn8WCSYQlbtBFRem7VhYUqKEv5hYVfMRJuYrhuSKnknmiHcaj/bitcoin-developer-and-researcher-association.png?format=2500w)
