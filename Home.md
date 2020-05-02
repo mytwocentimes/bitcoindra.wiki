@@ -1,9 +1,9 @@
 Welcome to the BTCDRA wiki!
 
-#Guiding Principles#
-#Governance#
-#Practices#
-#Continual Improvement#
+# Guiding Principles 
+# Governance
+# Practices
+# Continual Improvement
 
 #Mission#
 The Bitcoin Developer & Researcher Association's mission is to contribute to greater Bitcoin development and research activity. We believe this may be achieved through:
